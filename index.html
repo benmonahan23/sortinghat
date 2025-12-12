@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sorting Hat — Find Your House</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <form id="sortingForm" aria-labelledby="title" novalidate>
+      <h1 id="title">Which Hogwarts House Fits You?</h1>
+
+      <section class="question">
+        <p>1) What trait do you value most?</p>
+        <label><input type="radio" name="q1" value="gryffindor" required> Bravery</label>
+        <label><input type="radio" name="q1" value="ravenclaw"> Intelligence</label>
+        <label><input type="radio" name="q1" value="hufflepuff"> Loyalty</label>
+        <label><input type="radio" name="q1" value="slytherin"> Ambition</label>
+      </section>
+
+      <section class="question">
+        <p>2) What is your greatest fear?</p>
+        <label><input type="radio" name="q2" value="gryffindor" required> Failure</label>
+        <label><input type="radio" name="q2" value="ravenclaw"> Mediocrity</label>
+        <label><input type="radio" name="q2" value="hufflepuff"> Being alone</label>
+        <label><input type="radio" name="q2" value="slytherin"> Powerlessness</label>
+      </section>
+
+      <section class="question">
+        <p>3) Which magical creature would you adopt?</p>
+        <label><input type="radio" name="q3" value="gryffindor" required> Hippogriff</label>
+        <label><input type="radio" name="q3" value="ravenclaw"> Phoenix</label>
+        <label><input type="radio" name="q3" value="hufflepuff"> Niffler</label>
+        <label><input type="radio" name="q3" value="slytherin"> Basilisk</label>
+      </section>
+
+      <div class="controls">
+        <button id="startAudio" type="button">Play Background Music</button>
+        <button id="submitBtn" type="submit">Submit</button>
+      </div>
+
+    </form>
+
+    <footer class="attribution">@ 2025 Ben Monahan</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
